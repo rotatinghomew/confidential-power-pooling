@@ -1,0 +1,15 @@
+[
+  {
+    "id": "Q-5",
+    "outreach": "T-36",
+    "contact": "CH-2",
+    "expires": "2027-02-01T18:00:00+08:00",
+    "windows": {
+      "Jan-N": {
+        "min": 370,
+        "max": 420,
+        "unit_cents": 58
+      }
+    }
+  }
+]

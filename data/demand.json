@@ -1,0 +1,93 @@
+[
+  {
+    "id": "D-1",
+    "firm": "A",
+    "site": "一车间",
+    "window": "Jan-N",
+    "kwh": 160,
+    "min": 100,
+    "max_price": 65,
+    "round": "winter"
+  },
+  {
+    "id": "D-2",
+    "firm": "B",
+    "site": "主厂",
+    "window": "Jan-N",
+    "kwh": 140,
+    "min": 120,
+    "max_price": 58,
+    "round": "winter"
+  },
+  {
+    "id": "D-3",
+    "firm": "C",
+    "site": "分厂",
+    "window": "Jan-N",
+    "kwh": 120,
+    "min": 90,
+    "max_price": 70,
+    "round": "winter"
+  },
+  {
+    "id": "D-4",
+    "firm": "A",
+    "site": "一车间",
+    "window": "Jan-N",
+    "kwh": 110,
+    "min": 90,
+    "max_price": 68,
+    "round": "winter",
+    "revises": "D-1"
+  },
+  {
+    "id": "D-5",
+    "firm": "A",
+    "site": "三车间",
+    "window": "Jan-E",
+    "kwh": 105,
+    "min": 90,
+    "max_price": 64,
+    "round": "winter"
+  },
+  {
+    "id": "D-6",
+    "firm": "C",
+    "site": "分厂",
+    "window": "Jan-E",
+    "kwh": 130,
+    "min": 100,
+    "max_price": 69,
+    "round": "winter"
+  },
+  {
+    "id": "D-7",
+    "firm": "D",
+    "site": "总厂",
+    "window": "Jan-E",
+    "kwh": 90,
+    "min": 50,
+    "max_price": 78,
+    "round": "winter"
+  },
+  {
+    "id": "D-8",
+    "firm": "E",
+    "site": "制造部",
+    "window": "Jan-N",
+    "kwh": 85,
+    "min": 60,
+    "max_price": 66,
+    "round": "winter"
+  },
+  {
+    "id": "D-9",
+    "firm": "F",
+    "site": "西厂",
+    "window": "Jan-N",
+    "kwh": 105,
+    "min": 95,
+    "max_price": 67,
+    "round": "winter"
+  }
+]

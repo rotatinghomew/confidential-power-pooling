@@ -1,0 +1,17 @@
+[
+  {
+    "id": "CH-1",
+    "contact": "北河售电东区",
+    "audience": "north-power"
+  },
+  {
+    "id": "CH-2",
+    "contact": "北河批发营业室",
+    "audience": "north-power"
+  },
+  {
+    "id": "CH-3",
+    "contact": "泊岛供电",
+    "audience": "harbor-grid"
+  }
+]
